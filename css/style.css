@@ -1,0 +1,958 @@
+/* ==================================================
+   1. CONFIGURAÇÕES GERAIS
+================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f4fa;
+    color: #29265f;
+}
+
+a {
+    color: #5937DB;
+}
+
+
+/* ==================================================
+   2. SIDEBAR - TODAS AS PÁGINAS
+================================================== */
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: linear-gradient(160deg, #202052, #4233a1);
+    color: white;
+    padding: 25px 12px;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    font-size: 24px;
+    margin-bottom: 100px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: white;
+    background: #7064ed;
+    padding: 12px;
+    border-radius: 7px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.sidebar a:hover {
+    background: #5841e6;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    text-align: center;
+    font-size: 11px;
+}
+
+.sidebar-bottom p {
+    margin-top: 6px;
+}
+
+.logoMenu img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: auto;
+}
+
+.logoPrincipal {
+    margin-top: auto;
+    display: flex;
+}
+
+.navegacao {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    width: 100%;
+    align-items: center;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.navegacao img {
+    width: 25px;
+    height: 25px;
+}
+
+
+/* ==================================================
+   3. PÁGINAS DE LOGIN E CADASTRO
+================================================== */
+
+/* Fundo */
+
+.PapelLoginCadastro {
+    min-height: 100vh;
+    width: 100%;
+    background-image:
+        linear-gradient(to bottom,
+            rgba(30, 0, 100, 0.1),
+            rgba(35, 30, 100, 0.7)),
+        url('img/LeC.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+
+.cardInfo {
+    min-height: 500px;
+    width: 460px;
+    max-width: 100%;
+    background-color: white;
+    color: #333;
+    border: 1px solid #E6EAF5;
+    border-radius: 38px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px;
+}
+
+/* Ícones */
+
+.Icon {
+    width: 80px;
+    height: 80px;
+    background-image: url('img/Login.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.IconC {
+    width: 80px;
+    height: 80px;
+    background-image: url('img/IconC.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.icone {
+    width: 40px;
+    height: 40px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    padding: 3px;
+    object-fit: contain;
+}
+
+.logo {
+    display: block;
+    width: 15%;
+    height: auto;
+    object-fit: contain;
+    margin-top: 10px;
+}
+
+/* Títulos */
+
+.PapelLoginCadastro h1 {
+    color: #3F269D;
+    font-size: 30px;
+    text-align: center;
+}
+
+.PapelLoginCadastro p {
+    font-size: 16px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Campos */
+
+.campo {
+    position: relative;
+    width: 300px;
+    max-width: 100%;
+}
+
+.PapelLoginCadastro input[type="text"],
+.PapelLoginCadastro input[type="email"],
+.PapelLoginCadastro input[type="password"],
+.PapelLoginCadastro input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    height: 40px;
+    outline: none;
+}
+
+.PapelLoginCadastro input:focus {
+    border-color: #5937DB;
+}
+
+/* Visualizar senha */
+
+.VerSenha {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* Checkbox */
+
+.checkbox {
+    width: 300px;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.checkbox input {
+    width: 16px;
+    height: 16px;
+    accent-color: #5937DB;
+    flex-shrink: 0;
+}
+
+.checkbox label {
+    font-size: 13px;
+}
+
+.checkbox span {
+    color: #3F269D;
+    display: inline;
+}
+
+/* Tipo de usuário */
+
+.tituloTipo {
+    width: 300px;
+    text-align: left;
+    font-size: 13px;
+    color: #3F269D;
+    margin-bottom: 12px;
+}
+
+.tipoUsuario {
+    width: 300px;
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.tipoUsuario input[type="radio"] {
+    display: none;
+}
+
+.tipoUsuario label {
+    width: 130px;
+    height: 42px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #888;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tipoUsuario label span {
+    font-size: 20px;
+}
+
+.tipoUsuario input[type="radio"]:checked+label {
+    background: linear-gradient(to right, #643BFF, #3C2399);
+    color: white;
+    border-color: transparent;
+}
+
+.tipoUsuario label:hover {
+    border-color: #643BFF;
+}
+
+/* Botões */
+
+.btn-entrar {
+    background: linear-gradient(to right, #643BFF, #3C2399);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 300px;
+    max-width: 100%;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.btn-cadastrar {
+    background: white;
+    color: black;
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 300px;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.btn-entrar:hover {
+    opacity: 0.9;
+}
+
+.btn-cadastrar:hover {
+    background-color: #f5f3fc;
+}
+
+
+/* ==================================================
+   4. DASHBOARD - TELA INICIAL
+================================================== */
+
+/* Área principal */
+
+main {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+/* Barra superior */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
+.topbar input {
+    width: 400px;
+    max-width: 65%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.profile span {
+    background: #ddd;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.profile small {
+    display: block;
+    color: #999;
+    margin-top: 3px;
+}
+
+/* Organização dos cards */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 0.8fr;
+    gap: 13px;
+}
+
+.card,
+.hero {
+    background: white;
+    padding: 13px;
+    border-radius: 8px;
+    min-width: 0;
+}
+
+.card h3 {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+/* Banner principal */
+
+.hero {
+    grid-column: 1;
+    min-height: 190px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    background:
+        linear-gradient(90deg, #17132eaa, #17132e44),
+        url("https://www.sintpq.org.br/arquivos/2024/nandoreis.jpg?1734624587990") center/cover;
+}
+
+.hero span {
+    font-size: 11px;
+}
+
+.hero h1 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.hero p {
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.hero button {
+    background: #6548ed;
+    color: white;
+    border: 0;
+    padding: 9px 15px;
+    border-radius: 20px;
+    width: fit-content;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* Ingressos */
+
+.ticket {
+    grid-column: 2 / 4;
+    text-align: center;
+}
+
+.qr {
+    font-size: 75px;
+    margin: 5px;
+    color: black;
+}
+
+.qr img {
+    width: 140px;
+    height: 140px;
+}
+
+.ticket p {
+    font-size: 10px;
+    color: #999;
+    margin-bottom: 5px;
+}
+
+.discount {
+    background: #f0edff;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 10px;
+    color: #6855e8;
+}
+
+.discount p {
+    margin-top: 5px;
+}
+
+/* Próximos eventos */
+
+.upcoming {
+    grid-column: 1;
+}
+
+.event {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #eee;
+    padding: 6px;
+    margin-bottom: 7px;
+    border-radius: 6px;
+}
+
+.event img {
+    width: 55px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.event strong {
+    font-size: 11px;
+}
+
+.event p,
+.event small {
+    font-size: 9px;
+    color: #999;
+    margin-top: 4px;
+}
+
+/* Rotas e mapa */
+
+.route {
+    grid-column: 2 / 4;
+}
+
+#mapa {
+    width: 100%;
+    height: 350px;
+    border-radius: 10px;
+    z-index: 1;
+}
+
+/* Restaurantes */
+
+.restaurants {
+    grid-column: 1;
+}
+
+.items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.items article {
+    border: 1px solid #eee;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.items img {
+    width: 100%;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.items strong {
+    display: block;
+    font-size: 9px;
+    margin: 5px 0;
+}
+
+.items p {
+    color: #e9c83b;
+    font-size: 9px;
+}
+
+.items small {
+    display: block;
+    font-size: 8px;
+    color: #6855e8;
+    margin-top: 5px;
+}
+
+/* Hotéis */
+
+.hotels {
+    grid-column: 2;
+}
+
+.hotel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 9px;
+    font-size: 9px;
+}
+
+.hotel img {
+    width: 65px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Cupons */
+
+.coupons {
+    grid-column: 3;
+}
+
+.coupon {
+    background: #f1efff;
+    padding: 10px 7px;
+    border-radius: 5px;
+    margin-bottom: 8px;
+    font-size: 9px;
+    color: #5944d8;
+}
+
+.coupon p {
+    color: #999;
+    margin-top: 4px;
+    font-size: 8px;
+}
+     
+/* PÁGINA DE CUPONS */
+
+.cardCupom {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 68%;
+    margin-left: 230px;
+    padding: 35px 20px;
+    box-sizing: border-box;
+    justify-content: center;
+}
+
+.cardOff {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 40%;
+    min-height: 130px;
+    padding: 20px 25px;
+    background-color: white;
+    border: 1px solid #e5def5;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(63, 38, 157, 0.08);
+    box-sizing: border-box;
+}
+
+.cardOff img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.infoCupom {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 5px;
+}
+
+.infoCupom h2 {
+    color: #30216e;
+    font-size: 20px;
+    margin: 0;
+}
+
+.infoCupom h4 {
+    color: #514779;
+    font-size: 14px;
+    margin: 0;
+}
+
+.validadeCupom {
+    color: #69626a;
+    font-size: 13px;
+    background-color: rgb(248, 199, 248);
+}
+
+
+/* ÁREA DOS CUPONS */
+
+.layoutCupons {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 40px;
+
+    margin-left: 220px;
+    padding: 30px;
+    align-items: start;
+}
+
+/* LISTA DE CARDS */
+
+.cardCupom {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cardOff {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    width: 100%;
+    min-height: 115px;
+    padding: 18px;
+
+    background-color: white;
+    border: 1px solid #e5def5;
+    border-radius: 15px;
+
+    box-shadow: 0 3px 10px rgba(63, 38, 157, 0.08);
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cardOff:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(63, 38, 157, 0.18);
+}
+
+.cardOff.selecionado {
+    border: 2px solid #6845d9;
+}
+
+.cardOff img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.infoCupom {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 5px;
+}
+
+.infoCupom h2 {
+    color: #30216e;
+    font-size: 17px;
+    margin: 0;
+}
+
+.infoCupom h4 {
+    color: #514779;
+    font-size: 13px;
+    margin: 0;
+}
+
+.validadeCupom {
+    color: #777;
+    font-size: 12px;
+}
+
+/* PAINEL DO QR CODE */
+
+.painelQR {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px;
+    min-height: 420px;
+
+    box-shadow: 0 3px 12px rgba(63, 38, 157, 0.08);
+}
+
+.painelQR.ativo {
+    display: flex;
+}
+
+.painelQR h1 {
+    color: #40249b;
+    font-size: 25px;
+    align-self: flex-start;
+    margin-bottom: 25px;
+}
+
+#qrCode {
+    padding: 15px;
+    border: 1px solid #eee;
+    margin-bottom: 15px;
+}
+
+#qrCode img {
+    display: block;
+}
+
+#tituloQR {
+    color: #40249b;
+    font-size: 17px;
+    text-align: center;
+}
+
+#validadeQR {
+    color: #999;
+    font-size: 12px;
+}
+
+#baixarQR {
+    background: linear-gradient(90deg, #7541e8, #40249b);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 35px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#baixarQR:hover {
+    opacity: 0.85;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .layoutCupons {
+        grid-template-columns: 1fr;
+        margin-left: 220px;
+    }
+}
+
+@media (max-width: 600px) {
+    .layoutCupons {
+        margin-left: 0;
+        padding: 15px;
+    }
+}
+
+
+
+/* ==================================================
+   5. RESPONSIVIDADE - LOGIN E CADASTRO
+================================================== */
+
+@media (max-width: 480px) {
+
+    .cardInfo {
+        padding: 20px 15px;
+        border-radius: 25px;
+    }
+
+    .PapelLoginCadastro h1 {
+        font-size: 25px;
+    }
+
+    .campo,
+    .checkbox,
+    .tipoUsuario,
+    .btn-entrar,
+    .btn-cadastrar {
+        width: 100%;
+    }
+}
+
+
+/* ==================================================
+   6. RESPONSIVIDADE - DASHBOARD
+================================================== */
+
+@media (max-width: 1000px) {
+
+    .dashboard-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero,
+    .upcoming,
+    .restaurants,
+    .hotels {
+        grid-column: 1;
+    }
+
+    .ticket,
+    .route,
+    .coupons {
+        grid-column: 2;
+    }
+}
+
+@media (max-width: 650px) {
+
+    /* Sidebar */
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 20px;
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sidebar-bottom {
+        display: none;
+    }
+
+    /* Conteúdo */
+
+    main {
+        margin-left: 0;
+        padding: 12px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero,
+    .ticket,
+    .upcoming,
+    .route,
+    .restaurants,
+    .hotels,
+    .coupons {
+        grid-column: 1;
+    }
+
+    .topbar input {
+        width: 65%;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .items {
+        grid-template-columns: 1fr;
+    }
+
+    .items img {
+        height: 130px;
+    }
+}

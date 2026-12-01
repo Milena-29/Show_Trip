@@ -7,7 +7,7 @@ const formLogin = document.getElementById('formLogin');
 
 if (formLogin) {
 
-    formLogin.addEventListener('submit', function (event) {
+    formLogin.addEventListener('submit', function(event) {
 
         event.preventDefault();
 
@@ -34,7 +34,7 @@ const formCadastro = document.getElementById('formCadastro');
 
 if (formCadastro) {
 
-    formCadastro.addEventListener('submit', function (event) {
+    formCadastro.addEventListener('submit', function(event) {
 
         event.preventDefault();
 
@@ -70,9 +70,9 @@ if (formCadastro) {
 
 const iconesSenha = document.querySelectorAll('.VerSenha');
 
-iconesSenha.forEach(function (icone) {
+iconesSenha.forEach(function(icone) {
 
-    icone.addEventListener('click', function () {
+    icone.addEventListener('click', function() {
 
         const campoSenha = icone.parentElement.querySelector('input');
 
@@ -100,16 +100,19 @@ const ParceiroSelecionado = document.getElementById('empresa');
 const iconeTurista = document.querySelector('.iconeTurista');
 const iconeParceiro = document.querySelector('.iconeParceiro');
 
-// Quando selecionar Turista
-ClienteSelecionado.addEventListener('change', function () {
+if (ClienteSelecionado && iconeTurista && iconeParceiro) {
 
-    iconeTurista.src = 'img/TuristaAtivo.png';
-    iconeParceiro.src = 'img/ParceiroNaoAtivo.png';
+    ClienteSelecionado.addEventListener('change', function() {
 
-});
+        iconeTurista.src = 'img/TuristaAtivo.png';
+        iconeParceiro.src = 'img/ParceiroNaoAtivo.png';
+
+    });
+
+}
 
 // Quando selecionar Parceiro
-ParceiroSelecionado.addEventListener('change', function () {
+ParceiroSelecionado.addEventListener('change', function() {
 
     iconeTurista.src = 'img/TuristaNaoAtivo.png';
     iconeParceiro.src = 'img/ParceiroAtivo.png';
@@ -117,28 +120,58 @@ ParceiroSelecionado.addEventListener('change', function () {
 });
 
 
-const DisponivelSelecionado = document.getElementById('DisponivelSelecionado');
-const UtilizadoSelecionado = document.getElementById('UtilizadoSelecionado');
+const cardsCupons = document.querySelectorAll(".cardOff");
 
-const cuponsDisponiveis = document.getElementById('cuponsDisponiveis');
-const cuponsUtilizados = document.getElementById('cuponsUtilizados');
+const painelQR = document.getElementById("painelQR");
+const qrCode = document.getElementById("qrCode");
 
-DisponivelSelecionado.addEventListener('click', function () {
+const tituloQR = document.getElementById("tituloQR");
+const validadeQR = document.getElementById("validadeQR");
 
-    cuponsDisponiveis.style.display = 'grid';
-    cuponsUtilizados.style.display = 'none';
+const baixarQR = document.getElementById("baixarQR");
 
-    DisponivelSelecionado.classList.add('ativo');
-    UtilizadoSelecionado.classList.remove('ativo');
+cardsCupons.forEach(card => {
+
+    card.addEventListener("click", () => {
+
+        const codigo = card.dataset.codigo;
+        const titulo = card.dataset.titulo;
+        const validade = card.dataset.validade;
+
+        qrCode.innerHTML = "";
+
+        cardsCupons.forEach(item => {
+            item.classList.remove("selecionado");
+        });
+
+        card.classList.add("selecionado");
+
+        painelQR.classList.add("ativo");
+
+        tituloQR.textContent = titulo;
+        validadeQR.textContent = "Válido somente até " + validade;
+
+        new QRCode(qrCode, {
+            text: codigo,
+            width: 180,
+            height: 180
+        });
+
+    });
 
 });
 
-UtilizadoSelecionado.addEventListener('click', function () {
+baixarQR.addEventListener("click", () => {
 
-    cuponsDisponiveis.style.display = 'none';
-    cuponsUtilizados.style.display = 'grid';
+    const imagemQR = qrCode.querySelector("img");
 
-    UtilizadoSelecionado.classList.add('ativo');
-    DisponivelSelecionado.classList.remove('ativo');
+    if (imagemQR) {
+        const link = document.createElement("a");
+
+        link.href = imagemQR.src;
+        link.download = "cupom-show-trip.png";
+
+        link.click();
+    }
 
 });

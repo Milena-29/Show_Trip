@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Show&Trip: Cupons e Desconto</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
@@ -27,7 +27,70 @@
         <img src="img/logo.png" alt="Show&Trip" class="logoPrincipal">
     </div>
 
-    <script src="script.js"></script>
+
+
+    <main class="layoutCupons">
+
+        <section class="cardCupom">
+
+            <div class="cardOff" data-codigo="HOTEL15" data-titulo="15% OFF em hotéis parceiros"
+                data-validade="31/12/2026">
+                <img src="img/hotelCupom.png" alt="Hotel">
+                <div class="infoCupom">
+                    <h2>15% OFF em hotéis parceiros</h2>
+                    <h4>Na sua próxima hospedagem.</h4>
+                    <div class="validadeCupom">Válido até 31/12/26</div>
+                </div>
+            </div>
+
+            <div class="cardOff" data-codigo="RESTAURANTE10" data-titulo="10% OFF em restaurantes"
+                data-validade="31/12/2026">
+                <img src="img/restauranteCupom.png" alt="Restaurante">
+                <div class="infoCupom">
+                    <h2>10% OFF em restaurantes</h2>
+                    <h4>Em restaurantes selecionados.</h4>
+                    <div class="validadeCupom">Válido até 31/12/26</div>
+                </div>
+            </div>
+
+            <div class="cardOff" data-codigo="EVENTO20" data-titulo="R$20,00 OFF em eventos" data-validade="31/12/2026">
+                <img src="img/cupomCupom.png" alt="Ingresso">
+                <div class="infoCupom">
+                    <h2>R$20,00 OFF em eventos</h2>
+                    <h4>Em compras acima de R$100.</h4>
+                    <div class="validadeCupom">Válido até 31/12/26</div>
+                </div>
+            </div>
+
+            <div class="cardOff" data-codigo="EXPERIENCIA5" data-titulo="5% OFF em experiências"
+                data-validade="31/12/2026">
+                <img src="img/mapaCupom.png" alt="Mapa">
+                <div class="infoCupom">
+                    <h2>5% OFF em experiências</h2>
+                    <h4>Explore mais com a Show&Trip.</h4>
+                    <div class="validadeCupom">Válido até 31/12/26</div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="painelQR" id="painelQR">
+
+            <h1>| Cupom Digital</h1>
+
+            <div id="qrCode"></div>
+
+            <h3 id="tituloQR"></h3>
+
+            <p id="validadeQR"></p>
+
+            <button id="baixarQR">↓ Baixar QR Code</button>
+
+        </section>
+
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 
 </html>
