@@ -21,11 +21,8 @@ a {
 
 
 /* ==================================================
-   2. ESTRUTURA UNIVERSAL - TODAS AS TELAS INTERNAS
+   2. SIDEBAR - TODAS AS PÁGINAS
 ================================================== */
-
-
-/* SIDEBAR */
 
 .sidebar {
     width: 220px;
@@ -75,9 +72,6 @@ a {
     margin-top: 6px;
 }
 
-
-/* LOGO DA SIDEBAR */
-
 .logoMenu img {
     display: block;
     width: 100%;
@@ -107,61 +101,11 @@ a {
 }
 
 
-/* ÁREA PRINCIPAL DAS PÁGINAS INTERNAS */
-
-.sidebar ~ main {
-    margin-left: 220px;
-    padding: 20px;
-}
-
-
-/* BARRA SUPERIOR E PESQUISA */
-
-.topbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 15px;
-    gap: 15px;
-}
-
-.topbar input {
-    width: 400px;
-    max-width: 65%;
-    padding: 11px;
-    border: 1px solid #ddd;
-    border-radius: 5px;
-}
-
-
-/* PERFIL DO USUÁRIO */
-
-.profile {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 12px;
-}
-
-.profile span {
-    background: #ddd;
-    padding: 10px;
-    border-radius: 50%;
-}
-
-.profile small {
-    display: block;
-    color: #999;
-    margin-top: 3px;
-}
-
-
 /* ==================================================
    3. PÁGINAS DE LOGIN E CADASTRO
 ================================================== */
 
-
-/* FUNDO */
+/* Fundo */
 
 .PapelLoginCadastro {
     min-height: 100vh;
@@ -182,8 +126,7 @@ a {
     align-items: center;
 }
 
-
-/* CARD */
+/* Card */
 
 .cardInfo {
     min-height: 500px;
@@ -199,8 +142,7 @@ a {
     padding: 25px;
 }
 
-
-/* ÍCONES */
+/* Ícones */
 
 .Icon {
     width: 80px;
@@ -238,8 +180,7 @@ a {
     margin-top: 10px;
 }
 
-
-/* TÍTULOS */
+/* Títulos */
 
 .PapelLoginCadastro h1 {
     color: #3F269D;
@@ -253,8 +194,7 @@ a {
     margin-top: 10px;
 }
 
-
-/* CAMPOS DE PREENCHIMENTO */
+/* Campos */
 
 .campo {
     position: relative;
@@ -279,8 +219,7 @@ a {
     border-color: #5937DB;
 }
 
-
-/* VISUALIZAR SENHA */
+/* Visualizar senha */
 
 .VerSenha {
     width: 20px;
@@ -294,8 +233,7 @@ a {
     z-index: 2;
 }
 
-
-/* CHECKBOX */
+/* Checkbox */
 
 .checkbox {
     width: 300px;
@@ -323,8 +261,7 @@ a {
     display: inline;
 }
 
-
-/* TIPO DE USUÁRIO */
+/* Tipo de usuário */
 
 .tituloTipo {
     width: 300px;
@@ -378,8 +315,7 @@ a {
     border-color: #643BFF;
 }
 
-
-/* BOTÕES */
+/* Botões */
 
 .btn-entrar {
     background: linear-gradient(to right, #643BFF, #3C2399);
@@ -423,8 +359,51 @@ a {
    4. DASHBOARD - TELA INICIAL
 ================================================== */
 
+/* Área principal */
 
-/* ORGANIZAÇÃO DOS CARDS */
+main {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+/* Barra superior */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
+.topbar input {
+    width: 400px;
+    max-width: 65%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.profile span {
+    background: #ddd;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.profile small {
+    display: block;
+    color: #999;
+    margin-top: 3px;
+}
+
+/* Organização dos cards */
 
 .dashboard-grid {
     display: grid;
@@ -445,8 +424,7 @@ a {
     margin-bottom: 12px;
 }
 
-
-/* BANNER PRINCIPAL */
+/* Banner principal */
 
 .hero {
     grid-column: 1;
@@ -486,8 +464,7 @@ a {
     cursor: pointer;
 }
 
-
-/* INGRESSOS */
+/* Ingressos */
 
 .ticket {
     grid-column: 2 / 4;
@@ -523,8 +500,7 @@ a {
     margin-top: 5px;
 }
 
-
-/* PRÓXIMOS EVENTOS */
+/* Próximos eventos */
 
 .upcoming {
     grid-column: 1;
@@ -558,8 +534,7 @@ a {
     margin-top: 4px;
 }
 
-
-/* ROTAS E MAPA */
+/* Rotas e mapa */
 
 .route {
     grid-column: 2 / 4;
@@ -572,8 +547,7 @@ a {
     z-index: 1;
 }
 
-
-/* RESTAURANTES */
+/* Restaurantes */
 
 .restaurants {
     grid-column: 1;
@@ -616,8 +590,7 @@ a {
     margin-top: 5px;
 }
 
-
-/* HOTÉIS */
+/* Hotéis */
 
 .hotels {
     grid-column: 2;
@@ -638,8 +611,7 @@ a {
     border-radius: 5px;
 }
 
-
-/* CUPONS */
+/* Cupons */
 
 .coupons {
     grid-column: 3;
@@ -660,95 +632,9 @@ a {
     font-size: 8px;
 }
 
-/*PÁGINA DE CUPONS*/
-
-.offCupom {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
-    gap: 20px;
-    background-color: transparent;
-    border: none;
-    width:25%;
-    margin-top: 40px;
-}
-
-.offCupom > div {
-    background-color: white;
-    border-radius: 12px;
-    padding: 20px;
-    border: 1px solid #ddd;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-}
-
-.infoOffCupom {
-    background-color: rgb(255, 155, 255);
-    border-radius: 10px;
-    width: fit-content;
-    padding: 3px 10px;
-    text-align: center;
-}
-
-.cuponsDisponíveisUsados {
-    background-color: rgb(255, 155, 255);
-}
-
-.conteudoCupons button.ativo {
-    background-color: rgb(255, 155, 255);
-    color: white;
-}
-
-.conteudoCupons button {
-    cursor: pointer;
-}
 
 /* ==================================================
-   5. RESPONSIVIDADE - ESTRUTURA UNIVERSAL
-================================================== */
-
-@media (max-width: 650px) {
-
-    /* SIDEBAR */
-
-    .sidebar {
-        position: relative;
-        width: 100%;
-        height: auto;
-    }
-
-    .sidebar h2 {
-        margin-bottom: 20px;
-    }
-
-    .sidebar nav {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .sidebar-bottom {
-        display: none;
-    }
-
-    /* ÁREA PRINCIPAL */
-
-    .sidebar ~ main {
-        margin-left: 0;
-        padding: 12px;
-    }
-
-    /* BARRA SUPERIOR */
-
-    .topbar {
-        flex-wrap: wrap;
-    }
-
-    .topbar input {
-        width: 65%;
-    }
-}
-
-
-/* ==================================================
-   6. RESPONSIVIDADE - LOGIN E CADASTRO
+   5. RESPONSIVIDADE - LOGIN E CADASTRO
 ================================================== */
 
 @media (max-width: 480px) {
@@ -773,7 +659,7 @@ a {
 
 
 /* ==================================================
-   7. RESPONSIVIDADE - DASHBOARD
+   6. RESPONSIVIDADE - DASHBOARD
 ================================================== */
 
 @media (max-width: 1000px) {
@@ -798,6 +684,34 @@ a {
 
 @media (max-width: 650px) {
 
+    /* Sidebar */
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 20px;
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sidebar-bottom {
+        display: none;
+    }
+
+    /* Conteúdo */
+
+    main {
+        margin-left: 0;
+        padding: 12px;
+    }
+
     .dashboard-grid {
         grid-template-columns: 1fr;
     }
@@ -810,6 +724,10 @@ a {
     .hotels,
     .coupons {
         grid-column: 1;
+    }
+
+    .topbar input {
+        width: 65%;
     }
 }
 
